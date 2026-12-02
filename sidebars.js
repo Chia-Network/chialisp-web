@@ -51,6 +51,7 @@ module.exports = {
     'common_issues',
     'attacks-and-countermeasures',
     'debugging',
+    'faq',
     {
       type: 'category',
       label: 'Primitives',
