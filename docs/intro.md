@@ -29,6 +29,18 @@ Here is an example:
 Many Chialisp code block examples on this site can be edited, and evaluated by clicking the play button in the top right. You can edit the program arguments at the top (if not present, click the keyboard button to add arguments).
 :::
 
+## Chialisp and CLVM
+
+Chialisp and CLVM are two different things, and it helps to know which is which:
+
+- **CLVM** (Chialisp Virtual Machine) is the lower-level language that the Chia blockchain runs on-chain. It is [Turing complete](https://en.wikipedia.org/wiki/Turing_completeness), and new operators can be added without a hard fork through the [`softfork` operator](/operators#softfork). Unless a hard fork changes it, CLVM is Chia's on-chain language.
+- **Chialisp** is a higher-level language that compiles into CLVM. Other languages could also be developed to compile into CLVM, but for now nearly all on-chain programming is done in Chialisp.
+
+### Who this site is for
+
+- If you want to create your own smart coins, use this site as your reference. You will need a deep understanding of Chialisp.
+- If you want to build an application that uses existing smart coins, you will only need a basic understanding of how Chialisp works. Most of that development is done in more familiar languages such as Python, Rust, or JavaScript.
+
 ## Design Decisions
 
 There are many reasons to choose [Lisp](<https://en.wikipedia.org/wiki/Lisp_(programming_language)>) as the basis for this language, even though it is over 60 years old.
