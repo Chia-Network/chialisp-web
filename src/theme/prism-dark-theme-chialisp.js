@@ -1,54 +1,64 @@
-// Original: https://github.com/dracula/visual-studio-code
-// Converted automatically using ./tools/themeFromVsCode
-var theme = {
+// Dark code theme in the chia.net brand colors. Each token color is at least 4.5:1 on the background.
+const theme = {
   plain: {
-    color: "#F8F8F2",
-    backgroundColor: "#161e32",
-    fontWeight: "bold",
+    color: '#fafbfc',
+    backgroundColor: '#161e32',
   },
-  styles: [{
-    types: ["keyword"],
-    style: {
-      color: "rgb(189, 147, 249)"
-    }
-  }, {
-    types: ["listop","class-name","quotes"],
-    style: {
-      color: "rgb(80, 250, 123)"
-    }
-  }, {
-    types: ["builtin"],
-    style: {
-      color: "rgb(5, 227, 223)"
-    }
-  }, {
-    types: ["number","hexadecimal","string","boolean"], //numbers and hexes must be the same color
-    style: {
-      color: "rgb(255, 184, 108)",
-      fontWeight: "normal",
-    }
-  }, {
-    types: ["punctuation", "symbol"],
-    style: {
-      color: "rgb(248, 248, 242)"
-    }
-  }, {
-    types: ["variable"],
-    style: {
-      fontStyle: "italic"
-    }
-  }, {
-    types: ["comment"],
-    style: {
-      color: "rgb(139, 154, 192)",
-      fontWeight: "normal",
-    }
-  }, {
-    types: ["function","car"],
-    style: {
-      color: "rgb(241, 250, 140)"
-    }
-  }]
+  styles: [
+    {
+      types: ['comment', 'prolog', 'doctype', 'cdata'],
+      style: { color: '#9aa1ae', fontStyle: 'italic' },
+    },
+    {
+      types: [
+        'keyword',
+        'builtin',
+        'listop',
+        'quotes',
+        'atrule',
+        'selector',
+        'important',
+      ],
+      style: { color: '#4ebc6d' },
+    },
+    {
+      types: [
+        'function',
+        'car',
+        'class-name',
+        'tag',
+        'attr-name',
+        'property',
+        'title',
+      ],
+      style: { color: '#7fb0ff' },
+    },
+    {
+      types: ['string', 'char', 'attr-value', 'regex', 'url', 'inserted'],
+      style: { color: '#8bd4a0' },
+    },
+    {
+      // Numbers and hexes must be the same color
+      types: ['number', 'hexadecimal', 'boolean', 'constant', 'variable'],
+      style: { color: '#c4a5ff' },
+    },
+    {
+      types: ['punctuation', 'operator', 'symbol', 'entity'],
+      style: { color: '#b8bdc9' },
+    },
+    {
+      types: ['deleted'],
+      style: { color: '#ff8a80' },
+    },
+    {
+      types: ['bold'],
+      style: { fontWeight: '600' },
+    },
+    {
+      types: ['italic'],
+      style: { fontStyle: 'italic' },
+    },
+  ],
 };
 
 module.exports = theme;

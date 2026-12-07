@@ -581,7 +581,12 @@ code {
 }
 
 .markdown :not(pre) > code {
-  padding: 0.1em 0.35em;
+  padding: 0.05em 0.35em;
+  border: 1px solid var(--chia-line);
+  border-radius: 0.25rem;
+  overflow-wrap: anywhere;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 pre,
@@ -590,6 +595,8 @@ pre,
 }
 
 .theme-code-block {
+  --chia-code-bar-height: 2.75rem;
+
   border: 1px solid var(--chia-line);
   box-shadow: none;
 }
@@ -598,6 +605,56 @@ pre,
   border-bottom: 1px solid var(--chia-line) !important;
   font-family: var(--chia-font-mono);
   font-size: 0.8125rem !important;
+}
+
+/* A block with a title or a language label (src/theme/CodeBlock) has a top bar, and its buttons sit in
+   that bar, always shown. */
+.theme-code-block.chia-code-bar {
+  position: relative;
+}
+
+.chia-code-bar [class*='codeBlockTitle'] {
+  display: flex;
+  align-items: center;
+  min-height: var(--chia-code-bar-height);
+  padding: 0.375rem 5.5rem 0.375rem var(--ifm-pre-padding) !important;
+  overflow-wrap: anywhere;
+}
+
+.chia-code-label [class*='codeBlockTitle'] {
+  color: var(--chia-label-copy);
+  font-family: var(--chia-font-sans);
+  font-size: 0.75rem !important;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.chia-code-bar [class*='codeBlockContent'] {
+  position: static;
+}
+
+.chia-code-bar [class*='buttonGroup'] {
+  top: 0;
+  align-items: center;
+  height: var(--chia-code-bar-height);
+}
+
+.chia-code-bar [class*='buttonGroup'] button {
+  border: 1px solid var(--chia-field-edge);
+  color: var(--chia-ink);
+  background: var(--chia-surface);
+  opacity: 1 !important;
+}
+
+.chia-code-bar [class*='buttonGroup'] button:hover {
+  background: var(--chia-selected);
+}
+
+.chia-code-bar [class*='buttonGroup'] button:focus-visible {
+  outline: 0.1875rem solid var(--chia-focus);
+  outline-offset: 0.125rem;
 }
 
 .docusaurus-highlight-code-line {
