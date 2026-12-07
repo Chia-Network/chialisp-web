@@ -1,54 +1,64 @@
-// Original: https://github.com/dracula/visual-studio-code
-// Converted automatically using ./tools/themeFromVsCode
-var theme = {
+// Light code theme in the chia.net brand colors. Each token color is at least 4.5:1 on the background.
+const theme = {
   plain: {
-    color: "#122957",
-    backgroundColor: "#eef0f5",
-    fontWeight: "bold"
+    color: '#122957',
+    backgroundColor: '#eef0f5',
   },
-  styles: [{
-    types: ["keyword"],
-    style: {
-      color: "#990096",
-    }
-  }, {
-    types: ["listop","class-name","quotes"],
-    style: {
-      color: "#006100"
-    }
-  }, {
-    types: ["builtin"],
-    style: {
-      color: "#127EAF"
-    }
-  }, {
-    types: ["number","hexadecimal","string","boolean"], //numbers and hexes must be the same color
-    style: {
-      color: "#B35C00",
-      fontWeight: "normal",
-    }
-  }, {
-    types: ["punctuation", "symbol"],
-    style: {
-      color: "#122957"
-    }
-  }, {
-    types: ["variable"],
-    style: {
-      fontStyle: "italic"
-    }
-  }, {
-    types: ["comment"],
-    style: {
-      color: "#656d7b",
-      fontWeight: "normal",
-    }
-  }, {
-    types: ["function","car"],
-    style: {
-      color: "#0045DB"
-    }
-  }]
+  styles: [
+    {
+      types: ['comment', 'prolog', 'doctype', 'cdata'],
+      style: { color: '#5f6878', fontStyle: 'italic' },
+    },
+    {
+      types: [
+        'keyword',
+        'builtin',
+        'listop',
+        'quotes',
+        'atrule',
+        'selector',
+        'important',
+      ],
+      style: { color: '#1d7a38' },
+    },
+    {
+      types: [
+        'function',
+        'car',
+        'class-name',
+        'tag',
+        'attr-name',
+        'property',
+        'title',
+      ],
+      style: { color: '#1b5fae' },
+    },
+    {
+      types: ['string', 'char', 'attr-value', 'regex', 'url', 'inserted'],
+      style: { color: '#095223' },
+    },
+    {
+      // Numbers and hexes must be the same color
+      types: ['number', 'hexadecimal', 'boolean', 'constant'],
+      style: { color: '#7a36e0' },
+    },
+    {
+      types: ['punctuation', 'operator', 'symbol', 'entity'],
+      style: { color: '#626a79' },
+    },
+    {
+      types: ['deleted'],
+      style: { color: '#b42318' },
+    },
+    {
+      types: ['bold'],
+      style: { fontWeight: '600' },
+    },
+    {
+      types: ['italic'],
+      style: { fontStyle: 'italic' },
+    },
+  ],
 };
 
 module.exports = theme;
