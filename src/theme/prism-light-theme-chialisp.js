@@ -39,7 +39,7 @@ const theme = {
     },
     {
       // Numbers and hexes must be the same color
-      types: ['number', 'hexadecimal', 'boolean', 'constant', 'variable'],
+      types: ['number', 'hexadecimal', 'boolean', 'constant'],
       style: { color: '#7a36e0' },
     },
     {
